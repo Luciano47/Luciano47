@@ -6,8 +6,12 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 🚀 Projetos em destaque
 
-### 🔐 Segurança e Finanças
-- **[seguran-a-PHP](https://github.com/Luciano47/seguran-a-PHP)** — Analisador de segurança de código PHP online: detecta SQL Injection, XSS, `eval`, inclusão de arquivos e mais, com nota de 0 a 100
+### 🔐 Segurança de Dados, Ciência de Dados e Finanças
+- **[analisador-logs-seguranca](https://github.com/Luciano47/analisador-logs-seguranca)** — Trilha de segurança de dados + ciência de dados em 5 passos: detecção de ataques em logs por regras, análise com pandas e score de suspeita por IP, Isolation Forest (machine learning) implementado do zero, séries temporais de picos de ataque e alertas automáticos com severidade, agrupamento e cooldown
+- **[seguran-a-PHP](https://github.com/Luciano47/seguran-a-PHP)** — Analisador de segurança de código PHP online: detecta SQL Injection, XSS, `eval`, inclusão de arquivos e mais, com nota de 0 a 100 — [demo ao vivo](https://luciano47.github.io/seguran-a-PHP/)
+- **[vulnerabilidade-php](https://github.com/Luciano47/vulnerabilidade-php)** — Varredura de segurança em projetos PHP pela linha de comando: aponta arquivo e linha de injeção SQL, senha em texto simples, hash fraco, `eval`/`shell_exec`, `unserialize()` inseguro, LFI/RFI e XSS, com código de saída para automação
+- **[vacina-injecao-consulta-usuarios](https://github.com/Luciano47/vacina-injecao-consulta-usuarios)** — Vacina contra injeção SQL: consulta de usuários com PDO e placeholders, mostrando o ataque `' OR '1'='1` vazando a tabela no jeito errado e retornando 0 usuários no jeito certo
+- **[prevenir-bypass-automacao](https://github.com/Luciano47/prevenir-bypass-automacao)** — Login seguro em PHP: `password_hash`/`password_verify`, placeholders contra bypass, tempo de resposta igual para usuário inexistente e limite de tentativas contra força bruta e automação
 - **[financas-pessoais](https://github.com/Luciano47/financas-pessoais)** — Controle de finanças pessoais em Python com SQLite: receitas, despesas, relatório mensal, metas por categoria e backup
 
 ### 🛢️ GLP, Tanques e Navios (simuladores em Python/Tkinter)
@@ -30,12 +34,12 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 ## 🛠️ Tecnologias que estudo e uso
 
 - **Linguagens:** Python · PHP · HTML/CSS · JavaScript
-- **Bibliotecas e ferramentas:** Tkinter · SQLite · LangChain · Git e GitHub
-- **Temas:** simuladores industriais (GLP) · segurança de código · automação · IA aplicada
+- **Bibliotecas e ferramentas:** Tkinter · SQLite · pandas · NumPy · Matplotlib · LangChain · Git e GitHub
+- **Temas:** segurança de dados + ciência de dados · simuladores industriais (GLP) · segurança de código · automação · IA aplicada
 
 ## 📊 Minha conta
 
-- **80 repositórios** — estudos, testes e projetos completos
+- **84 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
