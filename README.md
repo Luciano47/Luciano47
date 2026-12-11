@@ -13,6 +13,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 - **[php-security-scanner](https://github.com/Luciano47/php-security-scanner)** — Auditoria estática defensiva de aplicações PHP por severidade (crítico a baixo), com relatório JSON, registro de auditoria e programa de teste que verifica o scanner: 14 verificações, 14 aprovadas
 - **[seguranca-php](https://github.com/Luciano47/seguranca-php)** — Painel web de auditoria de segurança PHP (versão 2.0 do scanner): login protegido por senha com hash, varredura do projeto, relatório por severidade (crítico a baixo), download do relatório em JSON e teste de prova com 8 verificações aprovadas
 - **[seguranca-php-cpp-java](https://github.com/Luciano47/seguranca-php-cpp-java)** — Sentinela: sistema anti-força-bruta nas três linguagens — PHP faz o login seguro e registra tentativas, C++ bloqueia IP com 5+ falhas e Java gera o relatório de risco por IP, tudo testado de ponta a ponta
+- **[fortaleza-criptografia](https://github.com/Luciano47/fortaleza-criptografia)** — Fortaleza: criptografia ponta a ponta nas 5 linguagens (PHP, Python, C++, Java e JavaScript) — chaves de 256 bits, PBKDF2 com 200 mil iterações, detecção de adulteração e prova de compatibilidade cruzada 25/25
 - **[vacina-injecao-consulta-usuarios](https://github.com/Luciano47/vacina-injecao-consulta-usuarios)** — Vacina contra injeção SQL: consulta de usuários com PDO e placeholders, mostrando o ataque `' OR '1'='1` vazando a tabela no jeito errado e retornando 0 usuários no jeito certo
 - **[prevenir-bypass-automacao](https://github.com/Luciano47/prevenir-bypass-automacao)** — Login seguro em PHP: `password_hash`/`password_verify`, placeholders contra bypass, tempo de resposta igual para usuário inexistente e limite de tentativas contra força bruta e automação
 - **[monitor-integridade-arquivos-cpp](https://github.com/Luciano47/monitor-integridade-arquivos-cpp)** — Monitor de integridade de arquivos (FIM) em C++: baseline de hashes SHA-256 salva em banco, alertas com horário de arquivo alterado, novo ou removido
@@ -45,7 +46,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 📊 Minha conta
 
-- **88 repositórios** — estudos, testes e projetos completos
+- **89 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
