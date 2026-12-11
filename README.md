@@ -7,12 +7,15 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 ## 🚀 Projetos em destaque
 
 ### 🔐 Segurança de Dados, Ciência de Dados e Finanças
-- **[analisador-logs-seguranca](https://github.com/Luciano47/analisador-logs-seguranca)** — Trilha de segurança de dados + ciência de dados em 5 passos: detecção de ataques em logs por regras, análise com pandas e score de suspeita por IP, Isolation Forest (machine learning) implementado do zero, séries temporais de picos de ataque e alertas automáticos com severidade, agrupamento e cooldown
+- **[analisador-logs-seguranca](https://github.com/Luciano47/analisador-logs-seguranca)** — Trilha completa de segurança de dados + ciência de dados em 6 passos: detecção de ataques em logs por regras, análise com pandas e score de suspeita por IP, Isolation Forest (machine learning) implementado do zero, séries temporais de picos de ataque, alertas automáticos com severidade e classificação supervisionada (normal x ataque) — com teste que prova a trilha inteira: 15 verificações, 15 aprovadas
 - **[seguran-a-PHP](https://github.com/Luciano47/seguran-a-PHP)** — Analisador de segurança de código PHP online: detecta SQL Injection, XSS, `eval`, inclusão de arquivos e mais, com nota de 0 a 100 — [demo ao vivo](https://luciano47.github.io/seguran-a-PHP/)
 - **[vulnerabilidade-php](https://github.com/Luciano47/vulnerabilidade-php)** — Varredura de segurança em projetos PHP pela linha de comando: aponta arquivo e linha de injeção SQL, senha em texto simples, hash fraco, `eval`/`shell_exec`, `unserialize()` inseguro, LFI/RFI e XSS, com código de saída para automação
 - **[php-security-scanner](https://github.com/Luciano47/php-security-scanner)** — Auditoria estática defensiva de aplicações PHP por severidade (crítico a baixo), com relatório JSON, registro de auditoria e programa de teste que verifica o scanner: 14 verificações, 14 aprovadas
 - **[vacina-injecao-consulta-usuarios](https://github.com/Luciano47/vacina-injecao-consulta-usuarios)** — Vacina contra injeção SQL: consulta de usuários com PDO e placeholders, mostrando o ataque `' OR '1'='1` vazando a tabela no jeito errado e retornando 0 usuários no jeito certo
 - **[prevenir-bypass-automacao](https://github.com/Luciano47/prevenir-bypass-automacao)** — Login seguro em PHP: `password_hash`/`password_verify`, placeholders contra bypass, tempo de resposta igual para usuário inexistente e limite de tentativas contra força bruta e automação
+- **[monitor-integridade-arquivos-cpp](https://github.com/Luciano47/monitor-integridade-arquivos-cpp)** — Monitor de integridade de arquivos (FIM) em C++: baseline de hashes SHA-256 salva em banco, alertas com horário de arquivo alterado, novo ou removido
+- **[rate-limiter-autenticacao-cpp](https://github.com/Luciano47/rate-limiter-autenticacao-cpp)** — Rate limiter anti-brute force em C++: serviço local que libera ou nega tentativas de login, com bloqueio de 15 minutos após 5 falhas e modo de teste embutido
+- **[sinalizador-conexao-banco-exposto-cpp](https://github.com/Luciano47/sinalizador-conexao-banco-exposto-cpp)** — Sinalizador de banco de dados exposto em C++: verifica portas de MySQL, PostgreSQL, MongoDB, Redis e outros escutando fora do localhost (IPv4 e IPv6), com severidade e código de saída
 - **[financas-pessoais](https://github.com/Luciano47/financas-pessoais)** — Controle de finanças pessoais em Python com SQLite: receitas, despesas, relatório mensal, metas por categoria e backup
 
 ### 🛢️ GLP, Tanques e Navios (simuladores em Python/Tkinter)
@@ -34,13 +37,13 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 🛠️ Tecnologias que estudo e uso
 
-- **Linguagens:** Python · PHP · HTML/CSS · JavaScript
+- **Linguagens:** Python · PHP · C++ · HTML/CSS · JavaScript
 - **Bibliotecas e ferramentas:** Tkinter · SQLite · pandas · NumPy · Matplotlib · LangChain · Git e GitHub
 - **Temas:** segurança de dados + ciência de dados · simuladores industriais (GLP) · segurança de código · automação · IA aplicada
 
 ## 📊 Minha conta
 
-- **85 repositórios** — estudos, testes e projetos completos
+- **88 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
