@@ -18,6 +18,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 - **[fortaleza-docker](https://github.com/Luciano47/fortaleza-docker)** — Fortaleza no Docker: `docker compose up --build -d` sobe a demo e os testes das 5 linguagens
 - **[fortaleza-bancos-de-dados](https://github.com/Luciano47/fortaleza-bancos-de-dados)** — Cofre Fortaleza em SQLite, PostgreSQL, MySQL, MongoDB e Redis: o banco só guarda o pacote cifrado, prova 5/5
 - **[udbs-seguranca-bancos-de-dados](https://github.com/Luciano47/udbs-seguranca-bancos-de-dados)** — UDBS: painel web de segurança de bancos de dados (FastAPI + Docker), conexões criptografadas, achados e auditoria, corrigido e testado 9/9
+- **[protecao-seguranca-banco-de-dados](https://github.com/Luciano47/protecao-seguranca-banco-de-dados)** — Proteção: consulta parametrizada anti SQL Injection nas 5 linguagens + camada de criptografia, 15/15 testes e demo no ar
 - **[vacina-injecao-consulta-usuarios](https://github.com/Luciano47/vacina-injecao-consulta-usuarios)** — Vacina contra injeção SQL: consulta de usuários com PDO e placeholders, mostrando o ataque `' OR '1'='1` vazando a tabela no jeito errado e retornando 0 usuários no jeito certo
 - **[prevenir-bypass-automacao](https://github.com/Luciano47/prevenir-bypass-automacao)** — Login seguro em PHP: `password_hash`/`password_verify`, placeholders contra bypass, tempo de resposta igual para usuário inexistente e limite de tentativas contra força bruta e automação
 - **[monitor-integridade-arquivos-cpp](https://github.com/Luciano47/monitor-integridade-arquivos-cpp)** — Monitor de integridade de arquivos (FIM) em C++: baseline de hashes SHA-256 salva em banco, alertas com horário de arquivo alterado, novo ou removido
@@ -50,7 +51,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 📊 Minha conta
 
-- **93 repositórios** — estudos, testes e projetos completos
+- **94 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
