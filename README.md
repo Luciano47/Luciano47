@@ -15,6 +15,8 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 - **[seguranca-php-cpp-java](https://github.com/Luciano47/seguranca-php-cpp-java)** — Sentinela: sistema anti-força-bruta nas três linguagens — PHP faz o login seguro e registra tentativas, C++ bloqueia IP com 5+ falhas e Java gera o relatório de risco por IP, tudo testado de ponta a ponta
 - **[fortaleza-criptografia](https://github.com/Luciano47/fortaleza-criptografia)** — Fortaleza: criptografia ponta a ponta nas 5 linguagens (PHP, Python, C++, Java e JavaScript) — chaves de 256 bits, PBKDF2 com 200 mil iterações, detecção de adulteração e prova de compatibilidade cruzada 25/25
 - **[cofre-fortaleza](https://github.com/Luciano47/cofre-fortaleza)** — Cofre Fortaleza: backup criptografado de qualquer arquivo com o protocolo Fortaleza, senha errada não abre nem sobrescreve, prova 9/9
+- **[fortaleza-docker](https://github.com/Luciano47/fortaleza-docker)** — Fortaleza no Docker: `docker compose up --build -d` sobe a demo e os testes das 5 linguagens
+- **[fortaleza-bancos-de-dados](https://github.com/Luciano47/fortaleza-bancos-de-dados)** — Cofre Fortaleza em SQLite, PostgreSQL, MySQL, MongoDB e Redis: o banco só guarda o pacote cifrado, prova 5/5
 - **[vacina-injecao-consulta-usuarios](https://github.com/Luciano47/vacina-injecao-consulta-usuarios)** — Vacina contra injeção SQL: consulta de usuários com PDO e placeholders, mostrando o ataque `' OR '1'='1` vazando a tabela no jeito errado e retornando 0 usuários no jeito certo
 - **[prevenir-bypass-automacao](https://github.com/Luciano47/prevenir-bypass-automacao)** — Login seguro em PHP: `password_hash`/`password_verify`, placeholders contra bypass, tempo de resposta igual para usuário inexistente e limite de tentativas contra força bruta e automação
 - **[monitor-integridade-arquivos-cpp](https://github.com/Luciano47/monitor-integridade-arquivos-cpp)** — Monitor de integridade de arquivos (FIM) em C++: baseline de hashes SHA-256 salva em banco, alertas com horário de arquivo alterado, novo ou removido
@@ -47,7 +49,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 📊 Minha conta
 
-- **90 repositórios** — estudos, testes e projetos completos
+- **92 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
