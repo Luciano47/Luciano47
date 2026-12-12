@@ -6,6 +6,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 
 🌐 **Veja minhas 11 demos ao vivo:** https://luciano47.github.io/central-demos-luciano47/ (celular Android/iOS, Linux e Windows, sem instalar)
 - **[contribuicao-linux](https://github.com/Luciano47/contribuicao-linux)** — Programa em Python para contribuir no Linux, teste 3/3
+- **[protecao-linux-militar](https://github.com/Luciano47/protecao-linux-militar)** — Proteção robusta e defensiva do Linux, teste 2/2
 
 Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
@@ -64,7 +65,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 📊 Minha conta
 
-- **103 repositórios** — estudos, testes e projetos completos
+- **104 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
