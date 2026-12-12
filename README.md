@@ -59,3 +59,15 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 ---
 
 ⭐ Curtiu algum projeto? Deixa uma estrela e fique à vontade para estudar o código!
+
+## 🎓 Aberto para estudantes e universidades
+
+Todos os projetos aqui são **abertos para estudo**: estudantes, professores e
+universidades podem usar, copiar, adaptar e apresentar em aula, trabalhos e
+pesquisas — licença **MIT**, só manter o crédito.
+
+- Quer usar num trabalho? Pode, cita o repositório.
+- Achou um erro ou quer melhorar? Abre uma **issue** ou manda um **pull request**.
+- Quer um programa novo pra sua matéria? Pede numa issue que a gente constrói e testa.
+
+Produção com teste provando que funciona — é assim que a gente aprende. 🚀
