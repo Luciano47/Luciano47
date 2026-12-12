@@ -1,6 +1,10 @@
 # Olá, eu sou o Luciano Alves Bucci 👋
 
-Desenvolvedor em formação no Brasil, apaixonado por **Python** e **PHP**. Gosto de transformar ideias em programas que funcionam de verdade: simuladores industriais, ferramentas de segurança, automação e projetos com IA.
+💼 **Aberto a oportunidades de trabalho** em **segurança de dados** e **ciência de dados**.
+
+Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados. Trabalho com **Python, PHP, C++, Java e JavaScript**. Gosto de transformar ideias em programas que funcionam de verdade: criptografia ponta a ponta, detecção de ataques, simuladores industriais, automação e projetos com IA — tudo com teste que prova que funciona.
+
+🌐 **Veja minhas 11 demos ao vivo:** https://luciano47.github.io/central-demos-luciano47/ (celular Android/iOS, Linux e Windows, sem instalar)
 
 Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
