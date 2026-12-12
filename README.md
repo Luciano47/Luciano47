@@ -24,6 +24,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 - **[monitor-interacao-github](https://github.com/Luciano47/monitor-interacao-github)** — Monitor de interação: detecta estrela, fork e issue novos na conta, prova 9/9
 - **[detector-phishing](https://github.com/Luciano47/detector-phishing)** — Detector de phishing: risco de link/mensagem de 0 a 100 com motivos, prova 14/14
 - **[planilha-controle-bancario](https://github.com/Luciano47/planilha-controle-bancario)** — Planilha de controle bancário: gastos, escore e juros compostos, demo no ar
+- **[jogo-carnaval](https://github.com/Luciano47/jogo-carnaval)** — 🎭 Jogo de Carnaval: monte em cada estado, administre dinheiro virtual e dispute o Super Desfile no Rio pelo título de Campeã do Brasil
 - **[vacina-injecao-consulta-usuarios](https://github.com/Luciano47/vacina-injecao-consulta-usuarios)** — Vacina contra injeção SQL: consulta de usuários com PDO e placeholders, mostrando o ataque `' OR '1'='1` vazando a tabela no jeito errado e retornando 0 usuários no jeito certo
 - **[prevenir-bypass-automacao](https://github.com/Luciano47/prevenir-bypass-automacao)** — Login seguro em PHP: `password_hash`/`password_verify`, placeholders contra bypass, tempo de resposta igual para usuário inexistente e limite de tentativas contra força bruta e automação
 - **[monitor-integridade-arquivos-cpp](https://github.com/Luciano47/monitor-integridade-arquivos-cpp)** — Monitor de integridade de arquivos (FIM) em C++: baseline de hashes SHA-256 salva em banco, alertas com horário de arquivo alterado, novo ou removido
@@ -56,7 +57,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 📊 Minha conta
 
-- **99 repositórios** — estudos, testes e projetos completos
+- **100 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
