@@ -8,6 +8,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 - **[contribuicao-linux](https://github.com/Luciano47/contribuicao-linux)** — Programa em Python para contribuir no Linux, teste 3/3
 - **[protecao-linux-militar](https://github.com/Luciano47/protecao-linux-militar)** — Proteção robusta e defensiva do Linux, teste 2/2
 - **[detector-senha-vazada](https://github.com/Luciano47/detector-senha-vazada)** — Detector de senha vazada/fraca com alerta para trocar, teste 3/3
+- **[backup-criptografado](https://github.com/Luciano47/backup-criptografado)** — Backup criptografado com rastreio de acessos, teste 100/100
 
 Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
@@ -66,7 +67,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 📊 Minha conta
 
-- **105 repositórios** — estudos, testes e projetos completos
+- **106 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
