@@ -4,10 +4,12 @@
 
 Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados. Trabalho com **Python, PHP, C++, Java e JavaScript**. Gosto de transformar ideias em programas que funcionam de verdade: criptografia ponta a ponta, detecção de ataques, simuladores industriais, automação e projetos com IA — tudo com teste que prova que funciona.
 
-🌐 **Veja minhas 11 demos ao vivo:** https://luciano47.github.io/central-demos-luciano47/ (celular Android/iOS, Linux e Windows, sem instalar)
+🌐 **Veja minhas demos ao vivo:** https://luciano47.github.io/central-demos-luciano47/ (celular Android/iOS, Linux e Windows, sem instalar)
+
+🎬 **Vídeos dos projetos no YouTube:** [Fortaleza — criptografia ponta a ponta em 5 linguagens](https://youtu.be/7DX047Djp3A) · [Segurança em Linux — proteção robusta com auditoria e placar](https://youtu.be/77SeV6OYxC8)
 - **[contribuicao-linux](https://github.com/Luciano47/contribuicao-linux)** — Programa em Python para contribuir no Linux, teste 3/3
 - **[protecao-linux-militar](https://github.com/Luciano47/protecao-linux-militar)** — Proteção robusta e defensiva do Linux, teste 2/2
-- **[detector-senha-vazada](https://github.com/Luciano47/detector-senha-vazada)** — Detector de senha vazada/fraca com alerta para trocar, teste 3/3
+- **[detector-senha-vazada](https://github.com/Luciano47/detector-senha-vazada)** — Detector de senha vazada/fraca com alerta para trocar e cofre que trava após 5 tentativas, teste 100/100
 - **[backup-criptografado](https://github.com/Luciano47/backup-criptografado)** — Backup criptografado com rastreio de acessos, teste 100/100
 - **[monitor-wifi](https://github.com/Luciano47/monitor-wifi)** — Monitor de Wi-Fi com lista negra, teste 100/100
 - **[monitor-corpo-humano](https://github.com/Luciano47/monitor-corpo-humano)** — Temperatura, pressão, IMC e glicose, teste 100/100
@@ -39,7 +41,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 - **[planilha-controle-bancario](https://github.com/Luciano47/planilha-controle-bancario)** — Planilha de controle bancário: gastos, escore e juros compostos, demo no ar
 - **[jogo-carnaval](https://github.com/Luciano47/jogo-carnaval)** — 🎭 Jogo de Carnaval: monte em cada estado, administre dinheiro virtual e dispute o Super Desfile no Rio pelo título de Campeã do Brasil
 - **[controle-drone](https://github.com/Luciano47/controle-drone)** — Controle do seu drone pelo computador via SDK oficial, com simulador, teste 3/3
-- **[central-demos-luciano47](https://github.com/Luciano47/central-demos-luciano47)** — Central com as 11 demos ao vivo numa página só, teste 6/6
+- **[central-demos-luciano47](https://github.com/Luciano47/central-demos-luciano47)** — Central com as demos ao vivo e os programas 105 a 111 numa página só, teste 100/100
 - **[vacina-injecao-consulta-usuarios](https://github.com/Luciano47/vacina-injecao-consulta-usuarios)** — Vacina contra injeção SQL: consulta de usuários com PDO e placeholders, mostrando o ataque `' OR '1'='1` vazando a tabela no jeito errado e retornando 0 usuários no jeito certo
 - **[prevenir-bypass-automacao](https://github.com/Luciano47/prevenir-bypass-automacao)** — Login seguro em PHP: `password_hash`/`password_verify`, placeholders contra bypass, tempo de resposta igual para usuário inexistente e limite de tentativas contra força bruta e automação
 - **[monitor-integridade-arquivos-cpp](https://github.com/Luciano47/monitor-integridade-arquivos-cpp)** — Monitor de integridade de arquivos (FIM) em C++: baseline de hashes SHA-256 salva em banco, alertas com horário de arquivo alterado, novo ou removido
@@ -66,7 +68,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 🛠️ Tecnologias que estudo e uso
 
-- **Linguagens:** Python · PHP · C++ · HTML/CSS · JavaScript
+- **Linguagens:** Python · PHP · C++ · Java · HTML/CSS · JavaScript
 - **Bibliotecas e ferramentas:** Tkinter · SQLite · pandas · NumPy · Matplotlib · LangChain · Git e GitHub
 - **Temas:** segurança de dados + ciência de dados · simuladores industriais (GLP) · segurança de código · automação · IA aplicada
 
