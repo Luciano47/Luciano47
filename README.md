@@ -12,6 +12,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 - **[monitor-wifi](https://github.com/Luciano47/monitor-wifi)** — Monitor de Wi-Fi com lista negra, teste 100/100
 - **[monitor-corpo-humano](https://github.com/Luciano47/monitor-corpo-humano)** — Temperatura, pressão, IMC e glicose, teste 100/100
 - **[terra-medidas](https://github.com/Luciano47/terra-medidas)** — Polo a polo e profundidade de rios e mares, teste 100/100
+- **[organizador-abas](https://github.com/Luciano47/organizador-abas)** — Abas por sequência de uso, teste 100/100
 
 Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
@@ -70,7 +71,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 📊 Minha conta
 
-- **109 repositórios** — estudos, testes e projetos completos
+- **110 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
