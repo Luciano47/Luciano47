@@ -7,6 +7,8 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 🌐 **Veja minhas demos ao vivo:** https://luciano47.github.io/central-demos-luciano47/ (celular Android/iOS, Linux e Windows, sem instalar)
 
 🎬 **Vídeos dos projetos no YouTube:** [Fortaleza — criptografia ponta a ponta em 5 linguagens](https://youtu.be/7DX047Djp3A) · [Segurança em Linux — proteção robusta com auditoria e placar](https://youtu.be/77SeV6OYxC8)
+
+💼 **LinkedIn:** https://www.linkedin.com/in/luciano-alves-bucci-27a174456
 - **[contribuicao-linux](https://github.com/Luciano47/contribuicao-linux)** — Programa em Python para contribuir no Linux, teste 3/3
 - **[protecao-linux-militar](https://github.com/Luciano47/protecao-linux-militar)** — Proteção robusta e defensiva do Linux, teste 2/2
 - **[detector-senha-vazada](https://github.com/Luciano47/detector-senha-vazada)** — Detector de senha vazada/fraca com alerta para trocar e cofre que trava após 5 tentativas, teste 100/100
