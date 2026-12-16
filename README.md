@@ -18,6 +18,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 - **[terra-medidas](https://github.com/Luciano47/terra-medidas)** — Polo a polo e profundidade de rios e mares, teste 100/100
 - **[organizador-abas](https://github.com/Luciano47/organizador-abas)** — Abas por sequência de uso, teste 100/100
 - **[cofre-senhas-fortaleza](https://github.com/Luciano47/cofre-senhas-fortaleza)** — Cofre de senhas com senha-mestra, teste 100/100
+- **[impulsiona-youtube](https://github.com/Luciano47/impulsiona-youtube)** - Crescimento legítimo no YouTube: título, descrição, capítulos, tags, shorts e plano semanal, sem bots, teste 100/100
 
 Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
@@ -76,7 +77,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 📊 Minha conta
 
-- **119 repositórios** — estudos, testes e projetos completos
+- **121 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
