@@ -82,7 +82,7 @@ São **148 repositórios** no GitHub. Aqui no meu GitHub você encontra meus est
 
 ## 📊 Minha conta
 
-- **145 repositórios** — estudos, testes e projetos completos
+- **148 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
