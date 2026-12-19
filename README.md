@@ -9,6 +9,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 🎬 **Vídeos dos projetos no YouTube:** [Fortaleza — criptografia ponta a ponta em 5 linguagens](https://youtu.be/7DX047Djp3A) · [Segurança em Linux — proteção robusta com auditoria e placar](https://youtu.be/77SeV6OYxC8)
 
 💼 **LinkedIn:** https://www.linkedin.com/in/luciano-alves-bucci-27a174456
+- **[morfeu-loja](https://github.com/Luciano47/morfeu-loja)** — Morfeu Loja: loja de móveis planejados (sofás, camas, mesas, armários, cozinhas e escritório), com catálogo, busca, carrinho e pedidos, teste 100/100
 - **[moscascan-auto](https://github.com/Luciano47/moscascan-auto)** — MoscaScan Auto: scanner automóvel contra vírus pelo PC, confere programa/pendrive antes de ligar no carro e bloqueia os críticos, teste 100/100
 - **[protecao-celular](https://github.com/Luciano47/protecao-celular)** — Proteção Celular: app web de proteção do celular (antivírus, anti-golpe, cofre, backup e vigia), teste 100/100
 - **[contribuicao-linux](https://github.com/Luciano47/contribuicao-linux)** — Programa em Python para contribuir no Linux, teste 3/3
@@ -79,7 +80,7 @@ Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos te
 
 ## 📊 Minha conta
 
-- **144 repositórios** — estudos, testes e projetos completos
+- **145 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
