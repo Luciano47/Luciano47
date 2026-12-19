@@ -9,6 +9,8 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 🎬 **Vídeos dos projetos no YouTube:** [Fortaleza — criptografia ponta a ponta em 5 linguagens](https://youtu.be/7DX047Djp3A) · [Segurança em Linux — proteção robusta com auditoria e placar](https://youtu.be/77SeV6OYxC8)
 
 💼 **LinkedIn:** https://www.linkedin.com/in/luciano-alves-bucci-27a174456
+- **[agentes-lojas](https://github.com/Luciano47/agentes-lojas)** — Agentes de IA para lojas: atendimento, recomendação, estoque, preços, marketing, análise e segurança, teste 100/100
+- **[satiro-loja](https://github.com/Luciano47/satiro-loja)** — Loja do Sátiro: moda íntima masculina adulto 18+ com catálogo, busca, carrinho e pedidos, teste 100/100
 - **[rendas-nordestinas](https://github.com/Luciano47/rendas-nordestinas)** — Rendas Nordestinas: loja de biquíni, canga e lingerie de renda importada, todos os tamanhos, pra todos, com catálogo, busca, carrinho e pedidos, teste 100/100
 - **[moscascan-auto](https://github.com/Luciano47/moscascan-auto)** — MoscaScan Auto: scanner automóvel contra vírus pelo PC, confere programa/pendrive antes de ligar no carro e bloqueia os críticos, teste 100/100
 - **[protecao-celular](https://github.com/Luciano47/protecao-celular)** — Proteção Celular: app web de proteção do celular (antivírus, anti-golpe, cofre, backup e vigia), teste 100/100
@@ -23,7 +25,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 - **[cofre-senhas-fortaleza](https://github.com/Luciano47/cofre-senhas-fortaleza)** — Cofre de senhas com senha-mestra, teste 100/100
 - **[impulsiona-youtube](https://github.com/Luciano47/impulsiona-youtube)** - Crescimento legítimo no YouTube: título, descrição, capítulos, tags, shorts e plano semanal, sem bots, teste 100/100
 
-Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
+São **148 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
 ## 🚀 Projetos em destaque
 
