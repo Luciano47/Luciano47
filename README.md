@@ -9,6 +9,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 🎬 **Vídeos dos projetos no YouTube:** [Fortaleza — criptografia ponta a ponta em 5 linguagens](https://youtu.be/7DX047Djp3A) · [Segurança em Linux — proteção robusta com auditoria e placar](https://youtu.be/77SeV6OYxC8)
 
 💼 **LinkedIn:** https://www.linkedin.com/in/luciano-alves-bucci-27a174456
+- **[mosca-varejeira](https://github.com/Luciano47/mosca-varejeira)** — Mosca Varejeira: antivírus que fareja o código malicioso antes dele feder, scan estático, score de risco, quarentena e vigia em tempo real, Python puro, teste 20/20
 - **[agentes-lojas](https://github.com/Luciano47/agentes-lojas)** — Agentes de IA para lojas: atendimento, recomendação, estoque, preços, marketing, análise e segurança, teste 100/100
 - **[satiro-loja](https://github.com/Luciano47/satiro-loja)** — Loja do Sátiro: moda íntima masculina adulto 18+ com catálogo, busca, carrinho e pedidos, teste 100/100
 - **[rendas-nordestinas](https://github.com/Luciano47/rendas-nordestinas)** — Rendas Nordestinas: loja de biquíni, canga e lingerie de renda importada, todos os tamanhos, pra todos, com catálogo, busca, carrinho e pedidos, teste 100/100
@@ -25,7 +26,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 - **[cofre-senhas-fortaleza](https://github.com/Luciano47/cofre-senhas-fortaleza)** — Cofre de senhas com senha-mestra, teste 100/100
 - **[impulsiona-youtube](https://github.com/Luciano47/impulsiona-youtube)** - Crescimento legítimo no YouTube: título, descrição, capítulos, tags, shorts e plano semanal, sem bots, teste 100/100
 
-São **148 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
+São **149 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
 ## 🚀 Projetos em destaque
 
@@ -82,7 +83,7 @@ São **148 repositórios** no GitHub. Aqui no meu GitHub você encontra meus est
 
 ## 📊 Minha conta
 
-- **148 repositórios** — estudos, testes e projetos completos
+- **149 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
