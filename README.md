@@ -9,6 +9,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 🎬 **Vídeos dos projetos no YouTube:** [Fortaleza — criptografia ponta a ponta em 5 linguagens](https://youtu.be/7DX047Djp3A) · [Segurança em Linux — proteção robusta com auditoria e placar](https://youtu.be/77SeV6OYxC8)
 
 💼 **LinkedIn:** https://www.linkedin.com/in/luciano-alves-bucci-27a174456
+- **[mosca-emissor](https://github.com/Luciano47/mosca-emissor)** — Mosca Emissor: cada programa de segurança emite o evento real dele em 2 linhas, grava JSON por evento no formato da Mosca SIEM, com hora UTC, sequência e cadeia de hash que detecta adulteração, teste 100/100
 - **[mosca-siem](https://github.com/Luciano47/mosca-siem)** — Mosca SIEM: SIEM defensivo que fareja logs, correlaciona eventos, detecta força bruta, varredura e exfiltração e gera relatório, teste 100/100
 - **[mosca-firewall](https://github.com/Luciano47/mosca-firewall)** — Mosca Firewall: firewall defensivo padrão negar, permite só rede/porta liberada, bloqueia IP e portas perigosas, gera comandos nftables para o dono revisar e manda eventos para a Mosca SIEM, teste 100/100
 - **[mosca-varejeira](https://github.com/Luciano47/mosca-varejeira)** — Mosca Varejeira: antivírus que fareja o código malicioso antes dele feder, scan estático, score de risco, quarentena e vigia em tempo real, Python puro, teste 20/20
@@ -28,7 +29,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 - **[cofre-senhas-fortaleza](https://github.com/Luciano47/cofre-senhas-fortaleza)** — Cofre de senhas com senha-mestra, teste 100/100
 - **[impulsiona-youtube](https://github.com/Luciano47/impulsiona-youtube)** - Crescimento legítimo no YouTube: título, descrição, capítulos, tags, shorts e plano semanal, sem bots, teste 100/100
 
-São **151 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
+São **152 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
 ## 🚀 Projetos em destaque
 
@@ -85,7 +86,7 @@ São **151 repositórios** no GitHub. Aqui no meu GitHub você encontra meus est
 
 ## 📊 Minha conta
 
-- **151 repositórios** — estudos, testes e projetos completos
+- **152 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
