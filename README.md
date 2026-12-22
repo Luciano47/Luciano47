@@ -9,6 +9,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 🎬 **Vídeos dos projetos no YouTube:** [Fortaleza — criptografia ponta a ponta em 5 linguagens](https://youtu.be/7DX047Djp3A) · [Segurança em Linux — proteção robusta com auditoria e placar](https://youtu.be/77SeV6OYxC8)
 
 💼 **LinkedIn:** https://www.linkedin.com/in/luciano-alves-bucci-27a174456
+- **[pasta-seguranca-restantes](https://github.com/Luciano47/pasta-seguranca-restantes)** — Pasta Segurança Restantes: 21 pastas de segurança restantes, cada uma com seu emitir_siem.py, mosca_emissor.py e mosca_seguranca.py, teste 100/100, MIT.
 - **[pasta-seguranca](https://github.com/Luciano47/pasta-seguranca)** — Pasta Segurança: detector-phishing, mosca-varejeira, escudo-instalador e monitor-wifi, cada uma com emitir_siem.py, mosca_emissor.py e mosca_seguranca.py.
 - **[pasta-lojas](https://github.com/Luciano47/pasta-lojas)** — Pasta Lojas: todas-as-curvas-intimas, rendas-nordestinas, satiro-loja, doces-e-salgados e agentes-lojas.
 - **[mosca-emissor](https://github.com/Luciano47/mosca-emissor)** — Mosca Emissor: cada programa de segurança emite o evento real dele em 2 linhas, grava JSON por evento no formato da Mosca SIEM, com hora UTC, sequência e cadeia de hash que detecta adulteração, teste 100/100
@@ -31,7 +32,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 - **[cofre-senhas-fortaleza](https://github.com/Luciano47/cofre-senhas-fortaleza)** — Cofre de senhas com senha-mestra, teste 100/100
 - **[impulsiona-youtube](https://github.com/Luciano47/impulsiona-youtube)** - Crescimento legítimo no YouTube: título, descrição, capítulos, tags, shorts e plano semanal, sem bots, teste 100/100
 
-São **154 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
+São **155 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
 ## 🚀 Projetos em destaque
 
@@ -88,7 +89,7 @@ São **154 repositórios** no GitHub. Aqui no meu GitHub você encontra meus est
 
 ## 📊 Minha conta
 
-- **154 repositórios** — estudos, testes e projetos completos
+- **155 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
