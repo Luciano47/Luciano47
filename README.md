@@ -10,6 +10,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 
 💼 **LinkedIn:** https://www.linkedin.com/in/luciano-alves-bucci-27a174456
 - **[mosca-siem](https://github.com/Luciano47/mosca-siem)** — Mosca SIEM: SIEM defensivo que fareja logs, correlaciona eventos, detecta força bruta, varredura e exfiltração e gera relatório, teste 100/100
+- **[mosca-firewall](https://github.com/Luciano47/mosca-firewall)** — Mosca Firewall: firewall defensivo padrão negar, permite só rede/porta liberada, bloqueia IP e portas perigosas, gera comandos nftables para o dono revisar e manda eventos para a Mosca SIEM, teste 100/100
 - **[mosca-varejeira](https://github.com/Luciano47/mosca-varejeira)** — Mosca Varejeira: antivírus que fareja o código malicioso antes dele feder, scan estático, score de risco, quarentena e vigia em tempo real, Python puro, teste 20/20
 - **[agentes-lojas](https://github.com/Luciano47/agentes-lojas)** — Agentes de IA para lojas: atendimento, recomendação, estoque, preços, marketing, análise e segurança, teste 100/100
 - **[satiro-loja](https://github.com/Luciano47/satiro-loja)** — Loja do Sátiro: moda íntima masculina adulto 18+ com catálogo, busca, carrinho e pedidos, teste 100/100
@@ -27,7 +28,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 - **[cofre-senhas-fortaleza](https://github.com/Luciano47/cofre-senhas-fortaleza)** — Cofre de senhas com senha-mestra, teste 100/100
 - **[impulsiona-youtube](https://github.com/Luciano47/impulsiona-youtube)** - Crescimento legítimo no YouTube: título, descrição, capítulos, tags, shorts e plano semanal, sem bots, teste 100/100
 
-São **150 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
+São **151 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
 ## 🚀 Projetos em destaque
 
@@ -84,7 +85,7 @@ São **150 repositórios** no GitHub. Aqui no meu GitHub você encontra meus est
 
 ## 📊 Minha conta
 
-- **150 repositórios** — estudos, testes e projetos completos
+- **151 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
