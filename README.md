@@ -108,4 +108,3 @@ pesquisas — licença **MIT**, só manter o crédito.
 - Quer um programa novo pra sua matéria? Pede numa issue que a gente constrói e testa.
 
 Produção com teste provando que funciona — é assim que a gente aprende. 🚀
-- **[mosca-splunk-lab](https://github.com/Luciano47/mosca-splunk-lab)** — Mosca Splunk Lab: leva os eventos do Mosca Emissor/SIEM para o Splunk, com 8 buscas SPL prontas (força bruta vira alerta de SOC), amostra de 30 eventos e 
