@@ -33,7 +33,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 - **[cofre-senhas-fortaleza](https://github.com/Luciano47/cofre-senhas-fortaleza)** — Cofre de senhas com senha-mestra, teste 100/100
 - **[impulsiona-youtube](https://github.com/Luciano47/impulsiona-youtube)** - Crescimento legítimo no YouTube: título, descrição, capítulos, tags, shorts e plano semanal, sem bots, teste 100/100
 
-São **156 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
+São **166 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
 ## 🚀 Projetos em destaque
 
@@ -90,7 +90,7 @@ São **156 repositórios** no GitHub. Aqui no meu GitHub você encontra meus est
 
 ## 📊 Minha conta
 
-- **156 repositórios** — estudos, testes e projetos completos
+- **166 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
@@ -108,3 +108,23 @@ pesquisas — licença **MIT**, só manter o crédito.
 - Quer um programa novo pra sua matéria? Pede numa issue que a gente constrói e testa.
 
 Produção com teste provando que funciona — é assim que a gente aprende. 🚀
+- **[mosca-firewall-casa](https://github.com/Luciano47/mosca-firewall-casa)** — Mosca Firewall para casa, teste 100/100 + Mosca 100/100, MIT.
+- **[mosca-firewall-empresa](https://github.com/Luciano47/mosca-firewall-empresa)** — Mosca Firewall para empresa, teste 100/100 + Mosca 100/100, MIT.
+- **[mosca-firewall-nuvem](https://github.com/Luciano47/mosca-firewall-nuvem)** — Mosca Firewall para nuvem, teste 100/100 + Mosca 100/100, MIT.
+- **[mosca-firewall-celular](https://github.com/Luciano47/mosca-firewall-celular)** — Mosca Firewall para celular, teste 100/100 + Mosca 100/100, MIT.
+- **[mosca-firewall-iot](https://github.com/Luciano47/mosca-firewall-iot)** — Mosca Firewall para IoT, teste 100/100 + Mosca 100/100, MIT.
+- **[mosca-firewall-escola](https://github.com/Luciano47/mosca-firewall-escola)** — Mosca Firewall para escola, teste 100/100 + Mosca 100/100, MIT.
+- **[mosca-firewall-hospital](https://github.com/Luciano47/mosca-firewall-hospital)** — Mosca Firewall para hospital, teste 100/100 + Mosca 100/100, MIT.
+- **[mosca-firewall-loja](https://github.com/Luciano47/mosca-firewall-loja)** — Mosca Firewall para loja, teste 100/100 + Mosca 100/100, MIT.
+- **[mosca-firewall-servidor](https://github.com/Luciano47/mosca-firewall-servidor)** — Mosca Firewall para servidor, teste 100/100 + Mosca 100/100, MIT.
+- **[mosca-firewall-wifi](https://github.com/Luciano47/mosca-firewall-wifi)** — Mosca Firewall para Wi-Fi, teste 100/100 + Mosca 100/100, MIT.
+
+
+
+
+
+
+
+
+
+
