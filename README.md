@@ -33,7 +33,7 @@ Desenvolvedor no Brasil, foco em segurança de dados junto com ciência de dados
 - **[cofre-senhas-fortaleza](https://github.com/Luciano47/cofre-senhas-fortaleza)** — Cofre de senhas com senha-mestra, teste 100/100
 - **[impulsiona-youtube](https://github.com/Luciano47/impulsiona-youtube)** - Crescimento legítimo no YouTube: título, descrição, capítulos, tags, shorts e plano semanal, sem bots, teste 100/100
 
-São **166 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
+São **167 repositórios** no GitHub. Aqui no meu GitHub você encontra meus estudos e projetos práticos — todos testados e documentados, um por um.
 
 ## 🚀 Projetos em destaque
 
@@ -90,7 +90,7 @@ São **166 repositórios** no GitHub. Aqui no meu GitHub você encontra meus est
 
 ## 📊 Minha conta
 
-- **166 repositórios** — estudos, testes e projetos completos
+- **167 repositórios** — estudos, testes e projetos completos
 - Novos projetos toda semana: corrigidos, testados e documentados antes de subir
 
 ---
@@ -127,4 +127,6 @@ Produção com teste provando que funciona — é assim que a gente aprende. �
 
 
 
+
+- **[mosca-sentinela-oculta](https://github.com/Luciano47/mosca-sentinela-oculta)** — Mosca Sentinela Oculta: escondida, só atua em IP grave, senha errada, ligação repetida e mensagem de golpe, teste 100/100 + Mosca 100/100, MIT.
 
